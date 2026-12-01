@@ -12,8 +12,6 @@
   https://github.com/jgamblin
 - **toxtli** (42.0) — AI
   https://github.com/toxtli
-- **Bitwise-01** (39.3) — AI
-  https://github.com/Bitwise-01
 - **hexsecteam** (38.4) — AI
   https://github.com/hexsecteam
 - **jhaddix** (37.5) — AI, Full-Stack
@@ -22,6 +20,8 @@
   https://github.com/adarob
 - **kvfrans** (36.3) — AI
   https://github.com/kvfrans
+- **Bitwise-01** (35.9) — AI
+  https://github.com/Bitwise-01
 - **awni** (35.2) — AI
   https://github.com/awni
 - **gunthercox** (35.2) — AI, Full-Stack
