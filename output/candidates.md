@@ -12,7 +12,7 @@
   https://github.com/jgamblin
 - **toxtli** (42.0) — AI
   https://github.com/toxtli
-- **hexsecteam** (38.4) — AI
+- **hexsecteam** (38.5) — AI
   https://github.com/hexsecteam
 - **jhaddix** (37.5) — AI, Full-Stack
   https://github.com/jhaddix
