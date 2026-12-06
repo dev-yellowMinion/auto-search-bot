@@ -14,7 +14,7 @@
   https://github.com/toxtli
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
-- **jhaddix** (37.5) — AI, Full-Stack
+- **jhaddix** (37.7) — AI, Full-Stack
   https://github.com/jhaddix
 - **adarob** (36.4) — Full-Stack, AI
   https://github.com/adarob
