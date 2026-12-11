@@ -8,10 +8,10 @@
   https://github.com/santosomar
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
-- **toxtli** (42.0) — AI
-  https://github.com/toxtli
-- **jgamblin** (41.7) — AI, Full-Stack
+- **jgamblin** (42.0) — AI, Full-Stack
   https://github.com/jgamblin
+- **toxtli** (41.9) — AI
+  https://github.com/toxtli
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
 - **jhaddix** (37.7) — AI, Full-Stack
