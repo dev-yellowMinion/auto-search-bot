@@ -2,10 +2,10 @@
 
 - **howl-anderson** (92.0) — AI, Full-Stack
   https://github.com/howl-anderson
-- **santosomar** (62.3) — AI
-  https://github.com/santosomar
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
+- **santosomar** (59.9) — AI
+  https://github.com/santosomar
 - **dovvnloading** (55.6) — AI, Full-Stack
   https://github.com/dovvnloading
 - **jgamblin** (42.0) — AI, Full-Stack
