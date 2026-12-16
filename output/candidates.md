@@ -2,19 +2,19 @@
 
 - **howl-anderson** (92.0) — AI, Full-Stack
   https://github.com/howl-anderson
-- **dovvnloading** (63.5) — AI, Full-Stack
-  https://github.com/dovvnloading
 - **santosomar** (62.3) — AI
   https://github.com/santosomar
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
+- **dovvnloading** (55.6) — AI, Full-Stack
+  https://github.com/dovvnloading
 - **jgamblin** (42.0) — AI, Full-Stack
   https://github.com/jgamblin
 - **toxtli** (41.7) — AI
   https://github.com/toxtli
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
-- **jhaddix** (37.7) — AI, Full-Stack
+- **jhaddix** (37.8) — AI, Full-Stack
   https://github.com/jhaddix
 - **adarob** (36.4) — Full-Stack, AI
   https://github.com/adarob
