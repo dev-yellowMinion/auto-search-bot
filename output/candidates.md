@@ -4,7 +4,7 @@
   https://github.com/howl-anderson
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
-- **santosomar** (59.9) — AI
+- **santosomar** (57.0) — AI
   https://github.com/santosomar
 - **dovvnloading** (55.6) — AI, Full-Stack
   https://github.com/dovvnloading
