@@ -8,7 +8,7 @@
   https://github.com/santosomar
 - **dovvnloading** (55.7) — AI, Full-Stack
   https://github.com/dovvnloading
-- **jgamblin** (42.0) — AI, Full-Stack
+- **jgamblin** (42.1) — AI, Full-Stack
   https://github.com/jgamblin
 - **toxtli** (41.7) — AI
   https://github.com/toxtli
