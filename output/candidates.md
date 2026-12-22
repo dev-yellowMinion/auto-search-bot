@@ -30,7 +30,7 @@
   https://github.com/HackerPoet
 - **adamdotdevin** (33.4) — AI, Full-Stack
   https://github.com/adamdotdevin
-- **PaulSec** (28.7) — AI
+- **PaulSec** (29.6) — AI
   https://github.com/PaulSec
 - **CoreyMSchafer** (28.0) — 
   https://github.com/CoreyMSchafer
