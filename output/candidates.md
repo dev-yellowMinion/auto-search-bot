@@ -2,12 +2,12 @@
 
 - **howl-anderson** (92.0) — AI, Full-Stack
   https://github.com/howl-anderson
+- **dovvnloading** (61.8) — AI, Full-Stack
+  https://github.com/dovvnloading
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
 - **santosomar** (57.4) — AI
   https://github.com/santosomar
-- **dovvnloading** (55.8) — AI, Full-Stack
-  https://github.com/dovvnloading
 - **toxtli** (42.6) — AI
   https://github.com/toxtli
 - **jgamblin** (42.2) — AI, Full-Stack
@@ -30,7 +30,7 @@
   https://github.com/HackerPoet
 - **adamdotdevin** (33.4) — AI, Full-Stack
   https://github.com/adamdotdevin
-- **PaulSec** (29.6) — AI
+- **PaulSec** (30.6) — AI
   https://github.com/PaulSec
 - **CoreyMSchafer** (28.0) — 
   https://github.com/CoreyMSchafer
