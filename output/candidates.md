@@ -6,12 +6,12 @@
   https://github.com/jwasham
 - **santosomar** (57.4) — AI
   https://github.com/santosomar
-- **dovvnloading** (55.7) — AI, Full-Stack
+- **dovvnloading** (55.8) — AI, Full-Stack
   https://github.com/dovvnloading
-- **jgamblin** (44.9) — AI, Full-Stack
-  https://github.com/jgamblin
 - **toxtli** (42.6) — AI
   https://github.com/toxtli
+- **jgamblin** (42.2) — AI, Full-Stack
+  https://github.com/jgamblin
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
 - **jhaddix** (37.8) — AI, Full-Stack
