@@ -28,7 +28,7 @@
   https://github.com/gunthercox
 - **HackerPoet** (33.9) — AI
   https://github.com/HackerPoet
-- **adamdotdevin** (33.4) — AI, Full-Stack
+- **adamdotdevin** (30.8) — AI, Full-Stack
   https://github.com/adamdotdevin
 - **PaulSec** (30.6) — AI
   https://github.com/PaulSec
