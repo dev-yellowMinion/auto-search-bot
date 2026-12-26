@@ -32,7 +32,7 @@
   https://github.com/adamdotdevin
 - **PaulSec** (30.6) — AI
   https://github.com/PaulSec
-- **CoreyMSchafer** (28.0) — 
+- **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
 - **mingyuliutw** (20.0) — AI
   https://github.com/mingyuliutw
