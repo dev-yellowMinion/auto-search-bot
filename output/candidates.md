@@ -34,7 +34,7 @@
   https://github.com/PaulSec
 - **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
-- **DeadInternetStudios** (25.9) — AI, Full-Stack
+- **DeadInternetStudios** (26.1) — AI, Full-Stack
   https://github.com/DeadInternetStudios
 - **sahildua2305** (17.4) — Full-Stack, AI
   https://github.com/sahildua2305
