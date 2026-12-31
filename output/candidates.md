@@ -6,7 +6,7 @@
   https://github.com/dovvnloading
 - **jwasham** (60.4) — AI, Full-Stack
   https://github.com/jwasham
-- **santosomar** (57.4) — AI
+- **santosomar** (58.0) — AI
   https://github.com/santosomar
 - **toxtli** (42.6) — AI
   https://github.com/toxtli
@@ -34,7 +34,7 @@
   https://github.com/PaulSec
 - **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
-- **DeadInternetStudios** (26.1) — AI, Full-Stack
+- **DeadInternetStudios** (26.3) — AI, Full-Stack
   https://github.com/DeadInternetStudios
 - **sahildua2305** (17.4) — Full-Stack, AI
   https://github.com/sahildua2305
