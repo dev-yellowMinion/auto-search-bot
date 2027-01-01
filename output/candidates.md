@@ -10,7 +10,7 @@
   https://github.com/santosomar
 - **toxtli** (42.6) — AI
   https://github.com/toxtli
-- **jgamblin** (41.3) — AI, Full-Stack
+- **jgamblin** (40.7) — AI, Full-Stack
   https://github.com/jgamblin
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
@@ -32,7 +32,7 @@
   https://github.com/adamdotdevin
 - **PaulSec** (30.6) — AI
   https://github.com/PaulSec
-- **DeadInternetStudios** (29.4) — AI, Full-Stack
+- **DeadInternetStudios** (29.8) — AI, Full-Stack
   https://github.com/DeadInternetStudios
 - **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
