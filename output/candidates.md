@@ -10,7 +10,7 @@
   https://github.com/santosomar
 - **toxtli** (42.6) — AI
   https://github.com/toxtli
-- **jgamblin** (40.7) — AI, Full-Stack
+- **jgamblin** (40.8) — AI, Full-Stack
   https://github.com/jgamblin
 - **hexsecteam** (38.7) — AI
   https://github.com/hexsecteam
