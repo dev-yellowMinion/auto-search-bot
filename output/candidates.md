@@ -32,10 +32,10 @@
   https://github.com/adamdotdevin
 - **PaulSec** (30.6) — AI
   https://github.com/PaulSec
+- **DeadInternetStudios** (29.4) — AI, Full-Stack
+  https://github.com/DeadInternetStudios
 - **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
-- **DeadInternetStudios** (26.3) — AI, Full-Stack
-  https://github.com/DeadInternetStudios
 - **sahildua2305** (17.4) — Full-Stack, AI
   https://github.com/sahildua2305
 - **dayoonasanya** (14.6) — Full-Stack, AI
