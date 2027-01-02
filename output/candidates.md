@@ -32,7 +32,7 @@
   https://github.com/adamdotdevin
 - **PaulSec** (30.6) — AI
   https://github.com/PaulSec
-- **DeadInternetStudios** (29.9) — AI, Full-Stack
+- **DeadInternetStudios** (30.1) — AI, Full-Stack
   https://github.com/DeadInternetStudios
 - **CoreyMSchafer** (28.1) — 
   https://github.com/CoreyMSchafer
